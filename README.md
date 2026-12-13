@@ -1,2 +1,22 @@
-# first-study
-My first GitHub repository — learning Git from zero
+# \# first-study
+
+# 
+
+# 我的第一个 GitHub 仓库，用来练习 Git 和记录学习过程。
+
+# 
+
+# \## 学习记录
+
+# 
+
+# \- 2026-12-13：完成 Git 配置、SSH 认证、第一次 clone
+
+# 
+
+# \## 技术栈
+
+# 
+
+# \- 待补充
+
